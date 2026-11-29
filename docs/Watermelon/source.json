@@ -1,0 +1,38 @@
+{
+  "name": "Watermelon",
+  "identifier": "com.epsirho.watermelon.source",
+  "subtitle": "Melon's iOS app, for iOS 26 and newer.",
+  "description": "Beta builds of Watermelon for iOS 26 and newer. On iOS 27.3 or newer, add the Watermelon (Siri) source instead for Siri's new AI features.",
+  "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon/main/SideStore/icon.png",
+  "website": "https://github.com/EpsiRho/Watermelon",
+  "tintColor": "#E85D75",
+  "apps": [
+    {
+      "name": "Watermelon",
+      "bundleIdentifier": "com.epsirho.watermelon",
+      "developerName": "EpsiRho",
+      "subtitle": "Your Melon server on iPhone.",
+      "localizedDescription": "Watermelon is the iOS app for Melon, the self-hosted music server. Stream and download your library, build playlists and collections, see your listening stats, and play with visualizers and lyrics, at home or away.",
+      "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon/main/SideStore/icon.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "43",
+          "date": "2026-11-29",
+          "localizedDescription": "First GitHub Actions release of Watermlon IPA.\r\nSupports Melon v0.9.1.0",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon/releases/download/Beta-1.0.0.43/Watermelon.ipa",
+          "size": 9377396,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
