@@ -1,5 +1,5 @@
 name: Watermelon SideStore sources
-# Keeps epsirho.com/Watermelon/source.json and source-siri.json in step with the copies in the Watermelon repo, which its
+# Keeps epsirho.com/Watermelon/source.json and source-siri.json in step with the copies in EpsiRho/Watermelon-Beta-Releases, which Watermelon's
 # release workflow updates. Checks hourly; run it by hand right after a release to skip the wait.
 on:
   schedule:
@@ -17,12 +17,12 @@ jobs:
         run: |
           mkdir -p docs/Watermelon
           for f in source.json source-siri.json; do
-            # Skipped (not failed) while the Watermelon repo can't be read.
-            if curl -fsSL "https://raw.githubusercontent.com/EpsiRho/Watermelon/main/SideStore/$f" -o "$RUNNER_TEMP/$f" \
+            # Skipped (not failed) if that repo can't be read.
+            if curl -fsSL "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/$f" -o "$RUNNER_TEMP/$f" \
                && python3 -c "import json,sys; json.load(open(sys.argv[1]))" "$RUNNER_TEMP/$f"; then
               cp "$RUNNER_TEMP/$f" "docs/Watermelon/$f"
             else
-              echo "Couldn't read $f from the Watermelon repo; keeping the current copy"
+              echo "Couldn't read $f from Watermelon-Beta-Releases; keeping the current copy"
             fi
           done
           git config user.name "github-actions[bot]"
