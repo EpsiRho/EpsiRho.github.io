@@ -3,8 +3,8 @@
   "identifier": "com.epsirho.watermelon.source.siri",
   "subtitle": "Melon's iOS app, for iOS 27.3 and newer.",
   "description": "Beta builds of Watermelon for iOS 27.3 and newer, with Watermelon's actions offered to the new Siri. Same app as the regular source; add only one.",
-  "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon/main/SideStore/icon.png",
-  "website": "https://github.com/EpsiRho/Watermelon",
+  "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
+  "website": "https://github.com/EpsiRho/Watermelon-Beta-Releases",
   "tintColor": "#E85D75",
   "apps": [
     {
@@ -13,7 +13,7 @@
       "developerName": "EpsiRho",
       "subtitle": "Your Melon server on iPhone.",
       "localizedDescription": "Watermelon is the iOS app for Melon, the self-hosted music server. Stream and download your library, build playlists and collections, see your listening stats, and play with visualizers and lyrics, at home or away.",
-      "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon/main/SideStore/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
       "tintColor": "#E85D75",
       "category": "entertainment",
       "screenshots": [],
@@ -23,8 +23,8 @@
           "buildVersion": "43",
           "date": "2026-11-29",
           "localizedDescription": "First GitHub Actions release of Watermlon IPA.\r\nSupports Melon v0.9.1.0",
-          "downloadURL": "https://github.com/EpsiRho/Watermelon/releases/download/Beta-1.0.0.43/Watermelon-Siri.ipa",
-          "size": 9453169,
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.43/Watermelon-Siri.ipa",
+          "size": 9453173,
           "minOSVersion": "27.3"
         }
       ],
