@@ -1,0 +1,47 @@
+{
+  "name": "Watermelon (Siri)",
+  "identifier": "com.epsirho.watermelon.source.siri",
+  "subtitle": "Melon's iOS app, for iOS 27.3 and newer.",
+  "description": "Beta builds of Watermelon for iOS 27.3 and newer, with Watermelon's actions offered to the new Siri. Same app as the regular source; add only one.",
+  "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
+  "website": "https://github.com/EpsiRho/Watermelon-Beta-Releases",
+  "tintColor": "#E85D75",
+  "apps": [
+    {
+      "name": "Watermelon",
+      "bundleIdentifier": "com.epsirho.watermelon",
+      "developerName": "EpsiRho",
+      "subtitle": "Your Melon server on iPhone.",
+      "localizedDescription": "Watermelon is the iOS app for Melon, the self-hosted music server. Stream and download your library, build playlists and collections, see your listening stats, and play with visualizers and lyrics, at home or away.",
+      "iconURL": "https://raw.githubusercontent.com/EpsiRho/Watermelon-Beta-Releases/main/icon.png",
+      "tintColor": "#E85D75",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "61",
+          "date": "2026-11-29",
+          "localizedDescription": "## Changelog\n- Search tab is now the Library tab. Scroll your full library of songs, albums and artists with sorting, search still lives up top\n- A-Z scrubber on the side of the library, haptic and nice to scroll\n- Profile pictures! Tap your pfp in settings to change it, with crop and zoom\n- Gapless playback, songs that are meant to bridge (megamixes, live albums) now play seamlessly\n- Long tracks like hour long radio shows stream instead of loading first\n- Landscape now playing is now a Cover Flow style view, swipe through your queue\n- Lyrics show side by side with Cover Flow in landscape\n- Visualizers can now go in the background instead of over the album art\n- Bar visualizer can use theme colors in its gradient, by height, vertical or horizontal\n- Lyrics polish: smoother line changes, shine moves to the beat, upcoming lines glow in\n- New music era chart in stats\n- Background colors ease to a stop on pause instead of snapping\n\nSupports Melon v0.9.1.4",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.61/Watermelon-Siri.ipa",
+          "size": 9642614,
+          "minOSVersion": "27.3"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "43",
+          "date": "2026-11-29",
+          "localizedDescription": "First GitHub Actions release of Watermlon IPA.\r\nSupports Melon v0.9.1.0",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.43/Watermelon-Siri.ipa",
+          "size": 9453173,
+          "minOSVersion": "27.3"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
