@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "138",
+          "date": "2026-12-06",
+          "localizedDescription": "## What's Changed\r\n* Smoother artwork cropper, with banners and backgrounds by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/4\r\n* Faster Library tab: cover disk cache, cancelled loads, remembered letters by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/6\r\n* Fix adding a big playlist to another playlist by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/7\r\n* Editing: chapters, track links, multi-song edit, less text by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/5\r\n* Stats Deck: curated stat cards and toys, any period by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/11\r\n* Playlist polish: duplicate check, Select with multi-drag, live counts, full title tap by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/8\r\n* Playlist artwork: bigger preview, cleaner actions, Save to Photos by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/9\r\n* Filters: last played and in / not in a playlist or collection by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/10\r\n* Stream over downloads when the stream is better (per Wi-Fi / cellular) by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/12\r\n* Background styles: solid/tinted/vibrant per theme, custom colors, live theme switch by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/13\r\n* Animated artwork: play GIF/WebP covers, upload them as they are by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/14\r\n* Artist Jar: show the docked artist's rank and plays by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/15\r\n* Stats: big histories (200k/yr on device, server fast paths) by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/16\r\n\r\n\r\n**Full Changelog**: https://github.com/EpsiRho/Watermelon/compare/Beta-1.0.0.137...Beta-1.0.0.138",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.138/Watermelon.ipa",
+          "size": 13088756,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "137",
           "date": "2026-12-04",
           "localizedDescription": "## What's Changed\r\n* Keep downloaded art, names, lyrics, visuals and files in sync by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/2\r\n* Admin metadata editor, artwork sets and mix moderation by @EpsiRho in https://github.com/EpsiRho/Watermelon/pull/3",
