@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "144",
+          "date": "2026-12-11",
+          "localizedDescription": "## What's Changed\r\n* Add configurable cold-launch tab",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.144/Watermelon-Siri.ipa",
+          "size": 15176120,
+          "minOSVersion": "27.3"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "141",
           "date": "2026-12-08",
           "localizedDescription": "## What's Changed\r\n* Watermelon performance polish\r\n* Performance mode for older iPhones\r\n* Fix UI freezes when pressing play, at launch and on page changes",
