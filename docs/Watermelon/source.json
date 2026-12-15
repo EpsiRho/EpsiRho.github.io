@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "161",
+          "date": "2026-12-15",
+          "localizedDescription": "- Relative Scrubbing + settings for playhead scrubbing.",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.161/Watermelon.ipa",
+          "size": 16289992,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "160",
           "date": "2026-12-15",
           "localizedDescription": "**Full Changelog**: https://github.com/EpsiRho/Watermelon/compare/Beta-1.0.0.158...Beta-1.0.0.160",
