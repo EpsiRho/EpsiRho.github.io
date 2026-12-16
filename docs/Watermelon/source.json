@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "162",
+          "date": "2026-12-15",
+          "localizedDescription": "- login fixes for remote access over tailscale\r\n- Fix for storage losing track of spotlight customization.\r\n-",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.162/Watermelon.ipa",
+          "size": 16312046,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "161",
           "date": "2026-12-15",
           "localizedDescription": "- Relative Scrubbing + settings for playhead scrubbing.",
