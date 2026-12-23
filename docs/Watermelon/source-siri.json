@@ -20,6 +20,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "163",
+          "date": "2026-12-23",
+          "localizedDescription": "## What's Changed\r\n* Casting: repeat and Audio Lab effect in both directions\r\n* Connection: fix for stale objects looking for old addresses and smoothly switching accounts. \r\n* Loading: fixed refresh in many areas and moved to using loading light.",
+          "downloadURL": "https://github.com/EpsiRho/Watermelon-Beta-Releases/releases/download/Beta-1.0.0.163/Watermelon-Siri.ipa",
+          "size": 17057124,
+          "minOSVersion": "27.3"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "162",
           "date": "2026-12-15",
           "localizedDescription": "- login fixes for remote access over tailscale\r\n- Fix for storage losing track of spotlight customization.\r\n-",
